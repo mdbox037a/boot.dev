@@ -1,5 +1,5 @@
 export function averageScore(ratings: number[]) {
-  if (ratings) {
+  if (ratings.length > 0) {
     let total = 0;
     let count = 0;
     for (let rating of ratings) {
